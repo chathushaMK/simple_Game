@@ -1,0 +1,30 @@
+.counter-container {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  gap: 20px;
+}
+
+.count-display {
+  font-size: 10em;
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+
+.counter-button {
+  width: 150px;
+  height: 60px;
+  font-weight: bold;
+  background-color: #007bff;
+  color: white;
+  margin: 0 5px;
+  padding: 10px 20px;
+  font-size: 1.5em;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+ 
+}
+
+.counter-button:hover {
+  background-color: #0056b3;
+}
